@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Apple Vision Pro — TRUSSFALL</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Help test TRUSSFALL, the bridge engineering game, on Apple Vision Pro through TestFlight.">
+<style>
+  :root {
+    --paper: #F0EAD6;
+    --paper-2: #E8E0C8;
+    --ink: #1A1814;
+    --ink-soft: #4A4540;
+    --accent: #B8860B;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: Georgia, 'Times New Roman', serif;
+    line-height: 1.7;
+    font-size: 18px;
+    margin: 0;
+  }
+  body {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 80px 40px 120px 40px;
+  }
+  .eyebrow {
+    font-family: 'Courier New', Menlo, monospace;
+    color: var(--accent);
+    font-size: 13px;
+    letter-spacing: 0.12em;
+    margin-bottom: 16px;
+  }
+  h1 {
+    font-family: 'Courier New', Menlo, monospace;
+    font-size: 56px;
+    margin: 0 0 8px 0;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+  }
+  .effective {
+    font-family: 'Courier New', Menlo, monospace;
+    font-size: 14px;
+    color: var(--ink-soft);
+    margin-bottom: 48px;
+  }
+  .callout {
+    background: var(--paper-2);
+    border-left: 4px solid var(--accent);
+    padding: 24px 28px;
+    margin: 32px 0 56px 0;
+  }
+  .callout-label {
+    font-family: 'Courier New', Menlo, monospace;
+    color: var(--accent);
+    font-size: 13px;
+    letter-spacing: 0.12em;
+    margin-bottom: 12px;
+  }
+  h2 {
+    font-family: 'Courier New', Menlo, monospace;
+    font-size: 16px;
+    margin: 56px 0 12px 0;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+  }
+  .section-num {
+    color: var(--accent);
+    margin-right: 8px;
+  }
+  p, ul, ol { margin: 0 0 18px 0; }
+  ul, ol { padding-left: 24px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+  a:hover { text-decoration-thickness: 2px; }
+  strong { color: var(--ink); }
+  .join {
+    display: inline-block;
+    font-family: 'Courier New', Menlo, monospace;
+    font-size: 16px;
+    letter-spacing: 0.06em;
+    padding: 14px 22px;
+    border: 2px solid var(--accent);
+    text-decoration: none;
+    margin: 8px 0 24px 0;
+  }
+  @media (max-width: 560px) {
+    body { padding: 56px 22px 96px 22px; }
+    h1 { font-size: 40px; }
+  }
+</style>
+</head>
+<body>
+
+  <div class="eyebrow">— TRUSSFALL —</div>
+  <h1>Apple Vision Pro</h1>
+  <div class="effective">Updated: 11 December 2026</div>
+
+  <div class="callout">
+    <div class="callout-label">THE SHORT VERSION</div>
+    TRUSSFALL runs on Apple Vision Pro as its iPad version, in a floating window. Before switching it on in the Vision Pro App Store, I'd like a few Vision Pro owners to try it through TestFlight and tell me how building a bridge feels with your eyes and a pinch. It's free, and it's the same game as on iPhone and iPad.
+  </div>
+
+  <h2><span class="section-num">01 /</span> WHAT I'M TESTING</h2>
+  <ul>
+    <li>Placing joints and dragging beams between them by looking and pinching: can you hit the joint you meant?</li>
+    <li>Turning the 3D camera around a bridge, and the engineering lab (the forces in each member, the member card, the map of the last test).</li>
+    <li>Whether the text and buttons are comfortable to read and to target.</li>
+    <li>Anything that crashes, freezes or looks wrong.</li>
+  </ul>
+  <p>On Vision Pro the game already answers from a little farther around each joint and beam than on a phone. Your feedback decides how far.</p>
+
+  <h2><span class="section-num">02 /</span> HOW TO JOIN</h2>
+  <ol>
+    <li>On your Vision Pro, install <strong>TestFlight</strong> from the App Store.</li>
+    <li>Open this link on the Vision Pro:</li>
+  </ol>
+  <p><a class="join" href="https://testflight.apple.com/join/AqR1W7e6">Join the TRUSSFALL beta on TestFlight</a></p>
+  <ol start="3">
+    <li>Tap Accept, then Install.</li>
+  </ol>
+  <p>The link accepts Apple Vision Pro only. Purchases are free inside TestFlight and don't carry over to the App Store version. Each test build works for up to 90 days.</p>
+
+  <h2><span class="section-num">03 /</span> WHAT TO TELL ME</h2>
+  <p>Use TestFlight's own feedback (it can attach a screenshot), or email <a href="mailto:hello@trussfall.com?subject=TRUSSFALL%20on%20Apple%20Vision%20Pro">hello@trussfall.com</a>. The most useful things to mention: what you tried to do, what was hard or impossible, and your visionOS version. On Vision Pro the title screen also has a link straight to that email.</p>
+
+  <h2><span class="section-num">04 /</span> PRIVACY</h2>
+  <p>The beta is the same game, with the same rules as described in the <a href="/privacy.html">privacy policy</a>: no account, no ads, no tracking. Through TestFlight, Apple shares with me the crash reports and the feedback you choose to send.</p>
+
+</body>
+</html>
