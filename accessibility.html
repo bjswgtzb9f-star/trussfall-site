@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Accessibility statement for TRUSSFALL, the bridge-engineering puzzle game for iOS, iPadOS, visionOS and Android.">
+<title>Accessibility — TRUSSFALL</title>
+<link rel="stylesheet" href="/fonts/legal.css">
+<style>
+  :root {
+    --paper: #f6f2e8;
+    --ink: #14181f;
+    --ink-soft: #5e6068;
+    --accent: #b08418;
+    --rule: #d9d3c2;
+    --display: 'JetBrains Mono', ui-monospace, monospace;
+    --body: 'Source Serif 4', Georgia, serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--body);
+    font-size: 17px;
+    line-height: 1.7;
+    padding: 56px 24px 96px;
+  }
+  .wrap { max-width: 680px; margin: 0 auto; }
+  .eyebrow {
+    font-family: var(--display);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    color: var(--accent);
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+  h1 {
+    font-family: var(--display);
+    font-size: 34px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    margin: 0 0 8px;
+    line-height: 1.1;
+  }
+  .meta {
+    font-family: var(--display);
+    font-size: 12px;
+    color: var(--ink-soft);
+    letter-spacing: 0.06em;
+    margin-bottom: 40px;
+  }
+  h2 {
+    font-family: var(--display);
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    margin: 40px 0 8px;
+    text-transform: uppercase;
+  }
+  h2::before {
+    content: counter(section, decimal-leading-zero) ' / ';
+    color: var(--accent);
+    counter-increment: section;
+  }
+  body { counter-reset: section; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; text-decoration-thickness: 1px; }
+  a:hover { text-decoration-thickness: 2px; }
+  .tldr {
+    background: rgba(176, 132, 24, 0.08);
+    border-left: 3px solid var(--accent);
+    padding: 18px 22px;
+    margin: 0 0 32px;
+    font-size: 17px;
+  }
+  .tldr strong {
+    font-family: var(--display);
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 6px;
+    color: var(--accent);
+  }
+  hr { border: 0; border-top: 1px solid var(--rule); margin: 56px 0 24px; }
+  footer {
+    font-family: var(--display);
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    color: var(--ink-soft);
+    text-transform: uppercase;
+  }
+  .contact {
+    background: rgba(176, 132, 24, 0.06);
+    border: 1px solid var(--rule);
+    padding: 16px 20px;
+    margin-top: 8px;
+    font-family: var(--display);
+    font-size: 13px;
+    line-height: 1.6;
+  }
+  table { width: 100%; border-collapse: collapse; margin: 4px 0 16px; font-size: 15px; line-height: 1.5; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px 8px 0; border-bottom: 1px solid var(--rule); }
+  th { font-family: var(--display); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); font-weight: 700; }
+  .hist li { margin-bottom: 8px; }
+  .hist b { font-family: var(--display); font-size: 13px; }
+  .toc { font-family: var(--display); font-size: 12.5px; line-height: 1.9; margin: 0 0 8px; }
+  @media (max-width: 480px) {
+    body { padding: 36px 18px 72px; font-size: 16px; }
+    h1 { font-size: 28px; }
+    .tldr { font-size: 16px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="eyebrow">— Trussfall —</div>
+<h1>Accessibility</h1>
+<div class="meta">Last reviewed: 16 December 2026</div>
+
+<div class="tldr">
+<strong>The short version</strong>
+We want every student who likes building things to be able to play TRUSSFALL. The game has no time limits, no sign-in and no ads, a colour-blind palette, and it respects your device's Reduce Motion setting. Building bridges still depends on seeing the screen and dragging with a finger, mouse or trackpad, so TRUSSFALL does not yet work with a screen reader. If something gets in your way, write to us — it helps us decide what to fix first.
+</div>
+
+<h2>What TRUSSFALL supports today</h2>
+<ul>
+  <li><strong>No time pressure.</strong> Trials have no time limit; you can build, test and rebuild at your own pace.</li>
+  <li><strong>Colour-blind palette.</strong> Settings (⚙) → Colorblind Palette replaces the green and red that mark safe and overloaded results with blue and white, so the difference never depends on telling red from green.</li>
+  <li><strong>Reduce Motion.</strong> When Reduce Motion is turned on in your device's accessibility settings, the game leaves out its decorative effects, such as confetti and falling snow.</li>
+  <li><strong>Slow motion.</strong> Tests can be watched in slow motion and replayed, so you can follow how a bridge moves and where it fails.</li>
+  <li><strong>Sound and vibration you control.</strong> Sound effects and music have their own volume controls, and vibration (haptics) can be switched off. Sound is never needed to play: everything the game tells you is also shown on screen.</li>
+  <li><strong>Eleven languages.</strong> English, French, German, Italian, Spanish, Portuguese, Romanian, Russian, Japanese, and Simplified and Traditional Chinese, following your device's language.</li>
+  <li><strong>Labelled buttons.</strong> Many of the game's buttons carry text labels for assistive technologies.</li>
+  <li><strong>No accounts, no ads.</strong> There is nothing to sign in to and no advertising to dismiss.</li>
+</ul>
+
+<h2>Known limitations</h2>
+<ul>
+  <li>Building a bridge means placing and connecting beams by dragging on the screen, and judging the structure by sight. VoiceOver and TalkBack users cannot build bridges yet.</li>
+  <li>The game's text does not follow the device's text-size (Dynamic Type) setting.</li>
+  <li>Switch Control and keyboard-only play have not been tested.</li>
+</ul>
+
+<h2>Our approach</h2>
+<p>We use the Web Content Accessibility Guidelines (WCAG) 2.2, level AA, as our reference for text, colour, controls and motion, and we check each new version against them. TRUSSFALL does not yet fully conform; the limitations above are where it falls short today. This statement is based on our own review of the game.</p>
+
+<h2>Feedback and help</h2>
+<p>If you, a student or a teacher meet a barrier in TRUSSFALL, or need the game to work in a particular way for a classroom, please email <a href="mailto:hello@trussfall.com">hello@trussfall.com</a>. We read every message, reply as soon as we can, and use what you tell us to decide what to improve first.</p>
+
+<h2>Contact</h2>
+<p>See also our <a href="/privacy.html">Privacy Policy</a> and <a href="/terms.html">Terms of Use</a>.</p>
+<div class="contact">
+Ciprian Alexandru Frasinescu<br>
+Address: 1121, Boulevard Jacques Baudino, 83700 Saint Raphaël<br>
+Country: France<br>
+Email: hello@trussfall.com
+</div>
+
+<hr>
+<footer>© 2026 Ciprian Alexandru Frasinescu — All rights reserved</footer>
+
+</div>
+</body>
+</html>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Privacy Policy for TRUSSFALL, the engineering puzzle game for iOS and Android.">
+<meta name="description" content="Privacy Policy for TRUSSFALL, the bridge-engineering puzzle game for iOS, iPadOS, visionOS and Android.">
 <title>Privacy Policy — TRUSSFALL</title>
 <link rel="stylesheet" href="/fonts/legal.css">
 <style>
@@ -103,6 +103,12 @@
     font-size: 13px;
     line-height: 1.6;
   }
+  table { width: 100%; border-collapse: collapse; margin: 4px 0 16px; font-size: 15px; line-height: 1.5; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px 8px 0; border-bottom: 1px solid var(--rule); }
+  th { font-family: var(--display); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); font-weight: 700; }
+  .hist li { margin-bottom: 8px; }
+  .hist b { font-family: var(--display); font-size: 13px; }
+  .toc { font-family: var(--display); font-size: 12.5px; line-height: 1.9; margin: 0 0 8px; }
   @media (max-width: 480px) {
     body { padding: 36px 18px 72px; font-size: 16px; }
     h1 { font-size: 28px; }
@@ -115,61 +121,115 @@
 
 <div class="eyebrow">— Trussfall —</div>
 <h1>Privacy Policy</h1>
-<div class="meta">Effective: 10 December 2026</div>
+<div class="meta">Effective: 17 December 2026 · <a href="#history">Revision history</a></div>
 
 <div class="tldr">
 <strong>The short version</strong>
-TRUSSFALL doesn't collect your personal data. There are no accounts, no analytics SDKs and no advertising trackers. From game build v3.08 the game sends anonymous usage statistics — which trials are hard, where a purchase fails — with no identifier and no location, and you can switch them off in Settings. Everything else stays on your device. Delete the app and it's all gone. Schools and districts: see <a href="#schools">Schools and educational use</a>.
+TRUSSFALL doesn't collect your personal data. There are no accounts, no passwords, no cookies, no advertising and no analytics SDKs. From game build v3.08 the game sends anonymous usage statistics — which trials are hard, where a purchase fails — with no identifier and no location; you can switch them off in Settings, and each event is deleted after 60 days. Everything else stays on your device and belongs to you. Delete the app and it's all gone. Schools and districts: see <a href="#schools">Schools and educational use</a>.
 </div>
 
-<h2>What we collect</h2>
-<p>Nothing personal. TRUSSFALL is a single-player offline game. We do not ask for your name, email address, location, contacts, photos, microphone, or any other personal information. There is no account creation, no login, no profile. The only thing the game sends off your device is the anonymous usage statistics described below, and you can switch them off.</p>
+<p class="toc">
+<a href="#collect">What we collect</a> · <a href="#device">On your device</a> · <a href="#stats">Usage statistics</a> · <a href="#retention">Retention and deletion</a> · <a href="#security">Security</a> · <a href="#cookies">Cookies</a> · <a href="#third-parties">Third parties</a> · <a href="#ads">Advertising</a> · <a href="#children">Children (COPPA)</a> · <a href="#schools">Schools (FERPA)</a> · <a href="#rights">Your rights (GDPR)</a> · <a href="#changes">Changes</a> · <a href="#history">Revision history</a> · <a href="#contact">Contact</a>
+</p>
 
-<h2>What's stored on your device</h2>
-<p>The app saves your progress (level scores, completed trials, in-progress bridge designs, premium-unlock status, remaining hint count) using your device's local storage. This data lives only on your phone or tablet. We never see it. Deleting the app deletes the data.</p>
-<h2>Anonymous usage statistics</h2>
-<p>From game build v3.08 (shown on the title screen), TRUSSFALL sends short anonymous events to our own server, hosted by Cloudflare, so we can see which trials are too hard, where a purchase fails, and whether the game runs into an error. An event contains only: what happened (for example “trial started”, “trial won”, “store opened”, “purchase failed”), the trial number and its score, the game build, the platform (iOS or Android), your phone's language setting, a short technical error message when there is one, and a random session number that exists only in the game's memory while it is open.</p>
-<p>An event never contains your name, an account, an advertising or device identifier, your location, or anything you type. Our server does not store IP addresses. The statistics cannot be linked to you or to your device.</p>
-<p>Cloudflare processes these events on our behalf as a data processor, under its Data Processing Addendum. The events are sent only over HTTPS (TLS) and stored in Cloudflare D1, which encrypts stored data with AES-256.</p>
-<p>Individual events are kept for 180 days; after that only daily totals remain. You can switch the statistics off at any time in Settings (⚙) → Anonymous Usage Data; while they are off, nothing is sent. The first time you open a build that sends them, the title screen tells you so.</p>
+<h2 id="collect">What we collect</h2>
+<p>Nothing personal. TRUSSFALL is a single-player offline game. We do not ask for your name, email address, location, contacts, photos, microphone, camera or any other personal information. There is no account creation, no login, no profile. The only thing the game sends off your device is the anonymous usage statistics described below, and you can switch them off.</p>
+<p>This policy covers the TRUSSFALL apps for iPhone, iPad and Apple Vision Pro (App Store and TestFlight) and for Android (Google Play), and this website. If you play TRUSSFALL in a web browser on a third-party game portal such as CrazyGames, the portal's own privacy policy applies to the portal; the web version sends nothing to our server.</p>
+
+<h2 id="device">What's stored on your device</h2>
+<p>The app saves your progress (level scores, completed trials, in-progress bridge designs, premium-unlock status, remaining hint count, your settings) in the app's own storage on your device. This data lives only on your phone or tablet. It is never uploaded, we never see it, and there is no cloud sync. Deleting the app deletes the data.</p>
+<p><strong>It is yours.</strong> You — or, when the app is used at school, the student and the school — own everything you create or earn in TRUSSFALL, including bridge designs, progress and scores. We claim no ownership of it and no licence to it.</p>
+
+<h2 id="stats">Anonymous usage statistics</h2>
+<p>From game build v3.08 (shown on the title screen), TRUSSFALL sends short anonymous events to our own server, so we can see which trials are too hard, where a purchase fails, and whether the game runs into an error. The game itself sends them, over the internet, when the event happens — for example when a trial starts or is won. An event contains only: what happened (for example “trial started”, “trial won”, “store opened”, “purchase failed”), the trial number and its score, the game build, the platform (iOS or Android), the language the game is shown in, a short technical error message when there is one, and a random session number that exists only in the game's memory while it is open and is never stored on the device.</p>
+<p>An event never contains your name, an account, an advertising or device identifier, your location, your IP address or anything you type. The statistics cannot be linked to you or to your device, and they are not used to build a profile of anyone.</p>
+<p>You can switch the statistics off at any time in Settings (⚙) → Anonymous Usage Data; while they are off, nothing is sent. The first time you open a build that sends them, the title screen tells you so, before anything is sent.</p>
+
+<h2 id="retention">Retention and deletion</h2>
+<ul>
+  <li><strong>On your device.</strong> Your progress and designs stay until you delete the app, which erases them completely. Nothing is kept anywhere else.</li>
+  <li><strong>Usage statistics.</strong> Each individual event is deleted automatically 60 days after it is received, by a job that runs every day. After that, only daily totals remain — counts per day, app version, platform and game language, with no session number and nothing that relates to a single event or a single player.</li>
+  <li><strong>Deleting statistics.</strong> Because the events carry nothing that identifies you or your device, we cannot find “your” events to delete them on request; they are deleted for everyone after 60 days. Switching the statistics off in Settings stops them immediately.</li>
+</ul>
+
+<h2 id="security">How we protect data</h2>
+<ul>
+  <li><strong>Collecting as little as possible.</strong> The statistics are anonymous by design: no identifiers, no location, no IP address, no free text from the player.</li>
+  <li><strong>Encryption in transit.</strong> The statistics are sent only over HTTPS, with TLS 1.2 or later.</li>
+  <li><strong>Encryption at rest.</strong> They are stored in Cloudflare D1, which encrypts stored data with AES-256. On the device, progress and designs stay in the app's sandboxed storage, protected by the encryption built into iOS, iPadOS, visionOS and Android.</li>
+  <li><strong>Access.</strong> Only the developer can view the statistics, through a password-protected dashboard; the server's keys are kept as Cloudflare secrets, never in the app or the code.</li>
+  <li><strong>No accounts, no passwords.</strong> TRUSSFALL has no accounts and no sign-in, so there are no passwords to create or protect and no login for two-step or multi-factor authentication to secure. Purchases are protected by your Apple Account or Google Account and that store's own authentication.</li>
+  <li><strong>No sensitive information.</strong> TRUSSFALL does not collect any confidential or sensitive information — no personal, financial, health, biometric, location or student information.</li>
+</ul>
+
+<h2 id="cookies">Cookies</h2>
+<p>The TRUSSFALL app uses no cookies. It saves your progress in the app's own storage, which the game needs in order to work; that storage is never read by us or by anyone else. Our website, trussfall.com, sets no cookies and runs no analytics or third-party scripts; it only links to the App Store and Google Play.</p>
+
+<h2 id="third-parties">Third parties</h2>
+<p>We use three service providers, each only for what the game needs to work. No data is sold, rented or shared with anyone else.</p>
+<table>
+<tr><th>Who</th><th>What for</th><th>What it receives</th></tr>
+<tr><td>Cloudflare, Inc.</td><td>Runs our statistics server and database, and hosts this website.</td><td>The anonymous events described above, nothing else. Like any network that carries a request, Cloudflare handles the device's IP address in order to deliver it; our code never reads, logs or stores it.</td></tr>
+<tr><td>Apple</td><td>In-app purchases on Apple devices (StoreKit).</td><td>Apple handles the purchase under its <a href="https://www.apple.com/legal/privacy/" rel="noopener">privacy policy</a>; we receive only a confirmation that an item was bought — not your name, Apple Account or payment details.</td></tr>
+<tr><td>Google</td><td>In-app purchases on Android (Google Play Billing).</td><td>Google handles the purchase under its <a href="https://policies.google.com/privacy" rel="noopener">privacy policy</a>; we receive only a confirmation that an item was bought — not your name, Google Account or payment details.</td></tr>
+</table>
+<p>Apple and Google may also give us aggregated app statistics and anonymous crash reports from people who allowed this in their device settings (on iPhone and iPad: Settings → Privacy &amp; Security → Analytics &amp; Improvements → Share With App Developers). These reach us without anything that identifies the person.</p>
+<ul>
+  <li><strong>Opting out.</strong> You can stop all data sharing with Cloudflare by switching off Settings (⚙) → Anonymous Usage Data in the game. Apple's and Google's own statistics follow the device setting shown above. Nothing else is sent to a third party, except a purchase you choose to make.</li>
+  <li><strong>Our responsibility.</strong> We remain responsible for how our service providers handle data on our behalf. Cloudflare acts as our data processor under its <a href="https://www.cloudflare.com/dpa/" rel="noopener">Data Processing Addendum</a>, which binds it to confidentiality, security and data-protection obligations at least as protective as this policy and lets it use the data only to provide its service to us.</li>
+  <li><strong>If a provider changes.</strong> A new provider would receive no more data than described here and would be held to the same terms. If a change would add a provider or change what is shared, we update this policy first and tell you in the app before the new version sends anything (see <a href="#changes">Changes</a>).</li>
+</ul>
+
+<h2 id="ads">Advertising and tracking</h2>
+<ul>
+  <li><strong>No advertisements.</strong> TRUSSFALL shows no advertising of any kind — no banners, video or rewarded ads, no sponsored content — and contains no advertising SDK. The in-app store offers only TRUSSFALL's own optional content.</li>
+  <li><strong>No ad targeting.</strong> Nobody is targeted or profiled for advertising, and no advertising identifier is requested or used on any platform.</li>
+  <li><strong>No third-party tracking.</strong> No third party tracks you or collects information in the app or on this website for advertising, or for any other purpose.</li>
+  <li><strong>No tracking technologies.</strong> No web beacons, tracking pixels, social media pixels, fingerprinting or analytics SDKs (Google Analytics, Firebase, Mixpanel, Amplitude or similar).</li>
+  <li><strong>Nothing shared with advertisers.</strong> No data is sold or shared with advertisers or data brokers, so there is nothing to opt out of.</li>
+</ul>
+<p>Because we do not track you across apps, you will not see Apple's App Tracking Transparency prompt on iOS, and there is nothing for Android's ads privacy controls to limit.</p>
 
 <h2>Fonts</h2>
 <p>Since version 2.0 (December 2026, on the App Store and on Google Play), the game's two typefaces, Bricolage Grotesque and JetBrains Mono, are included inside the app, so the game no longer contacts Google Fonts or any other font service. Versions before 2.0 downloaded the typefaces from Google Fonts when the device was online; for that request Google received the device's IP address and standard technical information about the browser, such as the user agent, as with any request on the internet. According to Google, the Fonts API does not set cookies, and Google does not use this information to create profiles of users or for targeted advertising (<a href="https://developers.google.com/fonts/faq/privacy" rel="noopener">Google Fonts privacy FAQ</a>). Updating to version 2.0 or later ends that request.</p>
 
 <h2>In-app purchases</h2>
-<p>Purchases are processed by the store you installed the app from — Apple via StoreKit on iOS, or Google via Google Play Billing on Android. We receive an entitlement confirmation that you successfully purchased an item; we do not see your name, payment information, Apple ID, or Google Account. The store's own privacy policy governs how it handles your purchase data: <a href="https://www.apple.com/legal/privacy/" rel="noopener">apple.com/legal/privacy</a> and <a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a>.</p>
+<p>Purchases are processed by the store you installed the app from — Apple via StoreKit on iOS, or Google via Google Play Billing on Android. We receive an entitlement confirmation that you successfully purchased an item; we do not see your name, payment information, Apple Account or Google Account. In-app purchases are protected by the parental controls built into each platform: if a child uses TRUSSFALL, we recommend Ask to Buy through Apple Family Sharing, or purchase approvals through Google Play parental controls and Family Link.</p>
 
-<h2>What we don't do</h2>
-<ul>
-  <li>No third-party advertising or ad tracking.</li>
-  <li>No analytics SDKs (Google Analytics, Firebase, Mixpanel, Amplitude, or similar).</li>
-  <li>No social media tracking pixels.</li>
-  <li>No data sold or shared with anyone.</li>
-  <li>No advertising identifier is requested or used on any platform.</li>
-</ul>
-<p>Because we do not track you across apps, you will not see Apple's App Tracking Transparency prompt on iOS, and there is nothing for Android's ads privacy controls to limit.</p>
-
-<h2>Children's privacy</h2>
-<p>TRUSSFALL is suitable for all ages and does not collect personal data from anyone, including children under 13; the anonymous usage statistics contain nothing that identifies a player. In-app purchases are protected by the standard parental controls built into each platform. If a child uses TRUSSFALL, we recommend enabling Ask to Buy through Apple Family Sharing, or purchase approvals through Google Play parental controls and Family Link.</p>
+<h2 id="children">Children's privacy (COPPA)</h2>
+<p>TRUSSFALL is suitable for all ages, and children under 13 may use it, at home or at school. It does not collect personal information from children as defined by the U.S. Children's Online Privacy Protection Act (COPPA) — no name, contact details, photos, voice, location, or persistent identifier that could recognise a child over time or across apps and websites. The random session number in the usage statistics is created afresh each time the game opens, kept only in memory and discarded when it closes. Because no personal information is collected from children, no parental consent is needed. The usage statistics can be switched off on each device in Settings (⚙) → Anonymous Usage Data.</p>
 
 <h2 id="schools">Schools and educational use</h2>
 <p>TRUSSFALL can be used in classrooms without accounts or sign-in. For schools and districts reviewing the app:</p>
 <ul>
   <li><strong>Ownership.</strong> Students and their schools own everything they create or earn in TRUSSFALL: bridge designs, progress and scores. We claim no ownership of that data and no licence to it. It is stored only on the device, in the app's own storage. It is never uploaded and is erased when the app is deleted. There are no accounts and no cloud sync, so we hold no copy of it.</li>
   <li><strong>No student personal information.</strong> TRUSSFALL does not collect confidential, sensitive or personally identifiable information about students. The only data that can leave the device is the anonymous usage statistics described above, which contain no name, account, device or advertising identifier, location or IP address, and cannot be linked to a student. They can be switched off on each device in Settings (⚙) → Anonymous Usage Data; while they are off, nothing is sent to our server.</li>
-  <li><strong>Service providers.</strong> Cloudflare hosts the server and the database that receive the anonymous statistics, and acts as our data processor under its Data Processing Addendum, which binds it to data-protection, confidentiality and security obligations. Since version 2.0 the typefaces are included in the app, so no font service is contacted (see Fonts). Apple and Google process in-app purchases under their own privacy policies; we only receive a confirmation that an item was purchased. No data is sold or shared with anyone else, and the game contains no advertising and no third-party analytics SDKs.</li>
-  <li><strong>Encryption.</strong> In transit, the statistics are sent only over HTTPS (TLS). At rest on our side, they are stored in Cloudflare D1, which encrypts stored data with AES-256; our server never reads or stores IP addresses, and individual events are deleted after 180 days, after which only daily totals remain. On the device, progress and designs stay in the app's sandboxed storage, protected by the device's built-in storage encryption.</li>
-  <li><strong>Agreements.</strong> Districts that use a standard student data privacy agreement or questionnaire can send it to <a href="mailto:hello@trussfall.com">hello@trussfall.com</a>, and we will review it promptly.</li>
+  <li><strong>FERPA.</strong> TRUSSFALL does not collect, receive or store education records, or personally identifiable information from education records, within the meaning of the Family Educational Rights and Privacy Act (20 U.S.C. § 1232g; 34 CFR Part 99). The school keeps full control of its devices and of everything stored on them.</li>
+  <li><strong>No commercial use of students.</strong> We never sell student information, never use it for advertising, and never build profiles of students — and since we receive no student information, there is none to use.</li>
+  <li><strong>Service providers.</strong> Cloudflare hosts the server and the database that receive the anonymous statistics, and acts as our data processor under its Data Processing Addendum, which binds it to data-protection, confidentiality and security obligations (see <a href="#third-parties">Third parties</a>). Apple and Google process in-app purchases under their own privacy policies; we only receive a confirmation that an item was purchased. The game contains no advertising and no third-party analytics SDKs.</li>
+  <li><strong>Encryption.</strong> In transit, the statistics are sent only over HTTPS with TLS 1.2 or later. At rest, they are stored in Cloudflare D1, which encrypts stored data with AES-256; our server never reads or stores IP addresses, and individual events are deleted after 60 days, after which only daily totals remain. On the device, progress and designs stay in the app's sandboxed storage, protected by the device's built-in storage encryption.</li>
+  <li><strong>Agreements.</strong> Districts that use a standard student data privacy agreement or questionnaire can send it to <a href="mailto:hello@trussfall.com">hello@trussfall.com</a>, and we will review it promptly. Our <a href="/accessibility.html">accessibility statement</a> describes what the game supports today.</li>
 </ul>
 
-<h2>Your rights (GDPR / EU)</h2>
-<p>If you live in the European Economic Area, the UK, or another jurisdiction with similar data-protection law, you have the right to access, correct, delete, and port your personal data. Because TRUSSFALL does not collect personal data, most of these rights are automatic — there is nothing about you on our end to access, correct, or delete. The anonymous usage statistics cannot be traced back to a person, so they cannot be looked up or deleted per person; switching them off in Settings stops them. To remove your on-device data, simply uninstall the app.</p>
+<h2 id="rights">Your rights (GDPR / EU)</h2>
+<p>If you live in the European Economic Area, the UK, or another jurisdiction with similar data-protection law, you have the right to access, correct, delete, restrict and port your personal data, and to object to its use. Because TRUSSFALL does not collect personal data, most of these rights are automatic — there is nothing about you on our end to access, correct, or delete. The anonymous usage statistics cannot be traced back to a person, so they cannot be looked up or deleted per person; switching them off in Settings stops them, and every event is deleted after 60 days. To remove your on-device data, simply uninstall the app.</p>
+<p>To the extent that any processing could count as personal data — for example the IP address that Cloudflare's network handles to deliver a request — it rests on our legitimate interest in keeping the game working and improving it (Article 6(1)(f) GDPR), and you can object at any time by switching the statistics off. Cloudflare may carry a request through its servers outside the European Economic Area; such transfers are covered by the Standard Contractual Clauses in its Data Processing Addendum. There is no automated decision-making or profiling. You can also lodge a complaint with the French data protection authority (<a href="https://www.cnil.fr/" rel="noopener">CNIL</a>) or with the authority where you live.</p>
 
-<h2>Changes to this policy</h2>
-<p>If we ever change how the app handles data — for example, if a future version adds an opt-in feature like cloud save — we will update this page, change the "Effective" date at the top, and surface the change in-app before the new version takes effect.</p>
+<h2 id="changes">Changes to this policy</h2>
+<p>Before a change takes effect, we publish the new version on this page with a new Effective date and add it to the revision history below, so every earlier version can be traced. If a change affects what data leaves the device or who receives it — for example, if a future version adds an opt-in feature like cloud save — it applies only in a new app version: that version tells you about the change in the app the first time it opens, before it sends anything under the new terms. Schools and districts that have written to us are told by email in advance. We will never use data collected under an earlier version of this policy in a new way without asking first.</p>
 
-<h2>Contact</h2>
-<p>Privacy questions? Email <a href="mailto:hello@trussfall.com">hello@trussfall.com</a>.</p>
+<h2 id="history">Revision history</h2>
+<ul class="hist">
+  <li><b>17 Dec 2026</b> — Each section now answers the common school-vetting questions explicitly: retention cut from 180 to 60 days with a daily deletion job; TLS 1.2 or later; new sections on retention and deletion, security, cookies, third parties, advertising and tracking, COPPA and FERPA; GDPR legal basis and the right to complain; how changes are announced; this history.</li>
+  <li><b>10 Dec 2026</b> — Fonts: the typefaces are included in the app from version 2.0, so Google Fonts is no longer contacted.</li>
+  <li><b>9 Dec 2026</b> — New “Schools and educational use” section (ownership, service providers, encryption, agreements) and “Fonts” section; Cloudflare named as our data processor.</li>
+  <li><b>14 Oct 2026</b> — Anonymous usage statistics introduced from game build v3.08, with the opt-out switch and a notice on the title screen before anything is sent.</li>
+  <li><b>5 Aug 2026</b> — Android: purchases through Google Play Billing; no advertising identifier on any platform.</li>
+  <li><b>9 May 2026</b> — First version.</li>
+</ul>
+
+<h2 id="contact">Contact</h2>
+<p>Privacy questions? Email <a href="mailto:hello@trussfall.com">hello@trussfall.com</a>. See also our <a href="/terms.html">Terms of Use</a> and <a href="/accessibility.html">Accessibility statement</a>.</p>
 <div class="contact">
 Data Controller: Ciprian Alexandru Frasinescu<br>
 Address: 1121, Boulevard Jacques Baudino, 83700 Saint Raphaël<br>
